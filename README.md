@@ -4,7 +4,7 @@
 ## Introduction  
 **jarvis AI** is a voice-activated personal assistant that allows you to interact with your computer using your voice. It can understand spoken commands to perform actions like opening websites, and for more complex questions, it leverages a powerful **AI model (Gemini)** to provide intelligent, spoken responses, making your computer interaction seamless and hands-free.
 ## 🚀 Deployed App  
-**Live Demo:** [jarvis AI]  
+**Live Demo:** [jarvis-ai-assistant-yflx.vercel.app]  
 
 ## 📌 Features  
 - **Voice Recognition:** Speak to Neo and get instant responses.  
@@ -73,7 +73,7 @@ npm install
 npm run dev
 ```
 
-**Neo AI will now be running at**  (http://localhost:3000/) 🎉
+**jarvis AI will now be running at**  (http://localhost:3000/) 🎉
 
 ### 📸 Using Neo AI 
 
