@@ -73,7 +73,7 @@ npm install
 npm run dev
 ```
 
-**jarvis AI will now be running at**  (http://localhost:3000/) 🎉
+**jarvis AI will now be running at**  (jarvis-ai-assistant-yflx.vercel.app) 🎉
 
 ### 📸 Using Neo AI 
 
